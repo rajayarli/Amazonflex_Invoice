@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.pyc
+
+build/
+dist/
+
+100MSDCF/
+drone/
+
+Amazon_Flex_Invoices.xlsx
+Amazon_Flex_Invoices.csv
+
+Amazon_flex_invoicer.code-workspace
